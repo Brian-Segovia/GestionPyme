@@ -1,4 +1,3 @@
-
 # Changelog
 
 Todos los cambios importantes de GestionPyme se documentarán en este archivo.
@@ -8,11 +7,11 @@ El proyecto seguirá el versionado semántico (MAJOR.MINOR.PATCH).
 ## [Sin publicar]
 
 ### Agregado
-- Creación del archivo `.gitignore`.
-- Creación de la documentación inicial en `README.md`.
-- Creación del historial de cambios en `CHANGELOG.md`.
+- Configuración del entorno virtual de Python.
+- Incorporación de `requirements.txt`.
+- Instalación de OpenPyXL 3.1.5 para trabajar con archivos Excel.
+- Verificación de la disponibilidad de Tkinter y SQLite.
 
 ### Pendiente
-- Configuración inicial del proyecto Python.
-- Implementación de la estructura de carpetas.
-- Configuración de Git y GitHub.
+- Implementación de la conexión con la base de datos.
+- Desarrollo de los primeros módulos de la aplicación.

@@ -1,0 +1,36 @@
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Bases de datos locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuración local
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# IDE y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
